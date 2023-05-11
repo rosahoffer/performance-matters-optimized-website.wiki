@@ -10,4 +10,12 @@ Voor het performance gedeelte heb ik alle afbeeldingen die ik heb gebruikt in mi
 
 ![image](https://github.com/rosahoffer/performance-matters-optimized-website/assets/112861375/f541d8ad-a818-4d76-9525-c89d5275c949)
 
+### Testen
+***
+
+Voor het testen op performance kwam ik erachter dat ik beter webP en avif kon gebruiken voor mijn afbeeldingen. De afbeeldingen waren al erg klein qua bestands-groote, maar ik had ze veel kleiner kunnen maken.
+
+![image](https://github.com/rosahoffer/performance-matters-optimized-website/assets/112861375/cdf3b11c-0be2-4d9b-bc60-027c5d8971a5)
+
+
 
