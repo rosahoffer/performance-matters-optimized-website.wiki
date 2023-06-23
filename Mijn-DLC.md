@@ -6,7 +6,7 @@ Voor het bouwen was ik verantwoordelijk voor de homepage en de contactpage. Ik b
 
 **Performance**
 
-Voor het performance gedeelte heb ik alle afbeeldingen die ik heb gebruikt in mijn code geschaald naar een klein bestandsformaat. Dit heb ik dan ook vermeld bij Joelle en Demi. Zo gebruikte Joelle een afbeelding waarvan het bestandsgrootte veelte groot was, hier wees ik haar op om dit bestand kleiner te maken door het op te slaan als een klein bestandsgrootte. Dit blijkt dan ook uit de testresultaten van het LightHouse Rapport.
+Doordat we samen de les hebben gevolgd over het toepassen van responsive images, wisten we hoe belangrijk het was om dit toe te passen om hoog te scoren op de Performance-test. Voor het performance gedeelte heb ik alle afbeeldingen die ik heb gebruikt in mijn code geschaald naar een klein bestandsformaat. Dit heb ik dan ook vermeld bij Joelle en Demi. Zo gebruikte Joelle een afbeelding waarvan het bestandsgrootte veelte groot was, hierdoor herinnerde ik haar aan de les die we hebben gevolgd. Zo hebben we samen ervoor gezorgd om dit bestand kleiner te maken door het op te slaan als een kleiner bestandsgrootte. Dit blijkt dan ook uit de testresultaten van het LightHouse Rapport.
 
 ![image](https://github.com/rosahoffer/performance-matters-optimized-website/assets/112861375/f541d8ad-a818-4d76-9525-c89d5275c949)
 
